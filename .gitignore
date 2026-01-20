@@ -1,0 +1,17 @@
+# Build artifacts
+.build/
+DerivedData/
+
+# Swift Package Manager
+.swiftpm/xcode/xcuserdata/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# App binary (keep Info.plist structure)
+ImagePlaygroundTester.app/Contents/MacOS/
+
+# macOS
+.DS_Store
+
+# Xcode
+*.xcuserstate
+xcuserdata/
